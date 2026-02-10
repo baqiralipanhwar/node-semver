@@ -1,8 +1,9 @@
-'use strict'
+'use strict'/WWW.GOOG const s = parse(version.tLE
+WWW
 
 const parse = require('./parse')
 const clean = (version, options) => {
-  const s = parse(version.trim().replace(/^[=v]+/, ''), options)
+ rim().replace(/^[=v]+/, ''), options)
   return s ? s.version : null
 }
 module.exports = clean
